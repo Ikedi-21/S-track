@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Tracker</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="con">
+      <h1>Student Tracker</h1>
+      <div class="stuname">
+        <label for="studentName">Student Name:</label>
+        <input
+          type="text"
+          id="studentName"
+          name="studentName"
+          required
+          placeholder="e.g. Amara Okafor"
+        />
+      </div>
+      <div class="stuname">
+        <label for="subjectCount">Number of Subjects:</label>
+        <div class="input-row">
+          <input
+            type="number"
+            id="subjectCount"
+            name="subjectCount"
+            min="1"
+            step="1"
+            placeholder="1 - 10"
+          />
+          <p id="ermsg"></p>
+          <button type="button" id="generateSubjects">Generate</button>
+        </div>
+      </div>
+      <div id="subjectsContainer"></div>
+      <button type="button" id="addStudent">Add Student</button>
+    </div>
+
+    <div id="studentList"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
